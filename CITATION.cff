@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use nbrain-umm-alqura-mcp in research or production systems, please cite it as below."
+type: software
+title: "nbrain-umm-alqura-mcp: Official MCP Server for Saudi Umm al-Qura & MENA Settlement"
+abstract: "Official Model Context Protocol server for Saudi Umm al-Qura Hijri conversion and Saudi/Egypt/UAE banking settlement days."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NBrain-Studio/nbrain-umm-alqura-mcp"
+url: "https://nbra.in/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "mcp"
+  - "hijri"
+  - "umm-alqura"
+  - "saudi"
+  - "fintech"
+  - "nbrain"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"
